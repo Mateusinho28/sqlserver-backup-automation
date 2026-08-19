@@ -1,0 +1,7 @@
+# Segredos gerados pelo New-NasCredential.ps1 - NUNCA versionar
+*.key
+*.cred
+Secrets/
+
+# Logs de execucao
+*.log
